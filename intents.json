@@ -1,0 +1,8 @@
+{
+  "intents": [
+    {"tag": "greeting", "patterns": ["hi", "hello", "hey"], "responses": ["Hi! I'm your Student Assistant. Ask about exams, fees, library."]},
+    {"tag": "exam_date", "patterns": ["when are exams", "exam date"], "responses": ["Mid-sem exams start from 15th Jan 2027."]},
+    {"tag": "fees", "patterns": ["fees last date", "fee payment"], "responses": ["Fee last date is 30th Dec 2026."]},
+    {"tag": "library", "patterns": ["library timing", "where is library"], "responses": ["Library open Mon-Sat, 9 AM to 6 PM."]}
+  ]
+}
