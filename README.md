@@ -1,4 +1,6 @@
 # AI Student Query Assistant
+## 🎥 Demo Video
+Watch here: https://youtu.be/5VzmLd1aZog?si=NMOPKpKSWhbM9P4D
 
 An AI Chatbot for college students to get instant answers about exams, fees, library, and timetable.
 
