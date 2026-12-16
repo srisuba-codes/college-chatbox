@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><title>Student Assistant</title></head>
+<body>
+<h2>AI Student Query Assistant</h2>
+<div id="box"></div>
+<input id="inp" placeholder="Kelvi kelu...">
+<button onclick="send()">Send</button>
+<script>
+async function send(){
+ let inp=document.getElementById('inp'); let msg=inp.value;
+ document.getElementById('box').innerHTML+=`<p>You: ${msg}</p>`;
+ let res=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:msg})});
+ let d=await res.json();
+ document.getElementById('box').innerHTML+=`<p>Bot: ${d.reply}</p>`;
+ inp.value='';
+}
+</script>
+</body></html>
